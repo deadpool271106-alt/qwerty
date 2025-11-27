@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>site</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --text:#e6eef6;
+      --muted:#9aa8b6;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#071022);color:var(--text);min-height:100vh;}
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:48px;height:48px;background:linear-gradient(135deg,var(--accent),#8b5cf6);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{display:flex;gap:14px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,0.03);color:var(--text)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;margin-bottom:34px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    h1{margin:0 0 12px;font-size:28px;line-height:1.05}
+    p.lead{margin:0 0 18px;color:var(--muted)}
+    .buttons{display:flex;gap:12px}
+    .btn{padding:10px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:var(--accent);color:#042027}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+
+    .stats{display:flex;gap:12px;margin-top:16px}
+    .stat{background:rgba(255,255,255,0.02);padding:10px 12px;border-radius:10px}
+    .stat strong{display:block}
+
+    /* Right panel */
+    .card-mini{background:var(--card);padding:18px;border-radius:12px}
+    .mini-title{font-size:14px;color:var(--muted);margin-bottom:8px}
+    .mini-item{display:flex;align-items:center;gap:12px;padding:10px 8px;border-radius:10px;margin-bottom:8px}
+    .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+
+    /* Features */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px}
+    .feature{background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);padding:18px;border-radius:12px;min-height:120px}
+    .feature h3{margin:0 0 8px}
+    .feature p{margin:0;color:var(--muted)}
+
+    /* Contact */
+    .contact{display:flex;gap:18px;flex-wrap:wrap}
+    form{background:var(--card);padding:16px;border-radius:12px;flex:1;min-width:260px}
+    form label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text);margin-bottom:12px}
+    form button{width:100%;padding:10px;border-radius:10px;border:0;background:var(--accent);font-weight:700;color:#012027}
+
+    .info{min-width:260px;padding:16px;border-radius:12px;background:rgba(255,255,255,0.02)}
+
+    footer{opacity:0.85;color:var(--muted);text-align:center;margin-top:34px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column;gap:12px;align-items:flex-start}
+      .hero{gap:12px}
+    }
+
+    /* small interactive niceties */
+    .btn:active{transform:translateY(1px)}
+    .feature:hover{transform:translateY(-6px);transition:all .25s}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">S</div>
+        <div>
+          <div style="font-weight:700">smn</div>
+          <div style="font-size:12px;color:var(--muted)">smn</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Bosh sahifa</a>
+        <a href="#features">Xususiyatlar</a>
+        <a href="#contact">Bog'lanish</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Oddiy, tez va chiroyli <br> </h1>
+        <p class="lead">Bu sahifa sizga portfel, loyiha yoki kichik biznes uchun boshlang'ich shablon bo'lib xizmat qiladi. O'zgartirishlar kiritishni xohlasangiz, ayting — men yordam beraman.</p>
+        <div class="buttons">
+          <button class="btn btn-primary">Boshlash</button>
+          <button class="btn btn-ghost">Ko'proq ma'lumot</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>3+</strong><small>Bo'lim</small></div>
+          <div class="stat"><strong>100%</strong><small>Responsive</small></div>
+        </div>
+      </div>
+
+      <aside class="card-mini">
+        <div class="mini-title">So'nggi yangiliklar</div>
+        <div class="mini-item"><div class="dot"></div><div>Yangi loyiha shabloni chiqarildi</div></div>
+        <div class="mini-item"><div class="dot"></div><div>Kontakt formasi ishlaydi</div></div>
+        <div class="mini-item"><div class="dot"></div><div>Mobil ko'rinish optimallashtirildi</div></div>
+      </aside>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="feature">
+        <h3>Toza dizayn</h3>
+        <p>Minimal uslub, o'qilishi oson yozuvlar va qattiq fokus.</p>
+      </div>
+      <div class="feature">
+        <h3>Responsive</h3>
+        <p>Har bir qurilmada moslashadi — telefon, planshet va desktop.</p>
+      </div>
+      <div class="feature">
+        <h3>Tez va yengil</h3>
+        <p>Faqat HTML va CSS — hech qanday kutubxona kerak emas.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <form onsubmit="event.preventDefault(); alert('Xabar yuborildi — demo');">
+        <label for="name">Ismingiz</label>
+        <input id="name" placeholder="Ism" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="email@misol.uz" required>
+        <label for="message">Xabar</label>
+        <textarea id="message" rows="5" placeholder="Xabar matni..."></textarea>
+        <button type="submit">Yuborish</button>
+      </form>
+
+      <div class="info">
+        <h4>Biz bilan bog'laning</h4>
+        <p style="color:var(--muted)">Manzil: Toshkent, O'zbekiston</p>
+        <p style="color:var(--muted)">Telefon: +998 90 000 00 00</p>
+      </div>
+    </section>
+
+    <footer>
+      © 
