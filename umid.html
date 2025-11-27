@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fresh Landing</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Poppins, sans-serif;
+      background: #fafafa;
+      color: #222;
+    }
+
+    header {
+      width: 100%;
+      padding: 22px 40px;
+      background: white;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h2 { font-weight: 700; letter-spacing: -1px; }
+
+    nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      font-size: 15px;
+      color: #333;
+      transition: 0.2s;
+    }
+    nav a:hover { color: #0088ff; }
+
+    .hero {
+      height: 82vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      background: linear-gradient(120deg, #fff, #e8f3ff);
+    }
+
+    .hero-text { max-width: 520px; }
+    .hero-text h1 { font-size: 46px; font-weight: 800; margin-bottom: 14px; }
+    .hero-text p { font-size: 17px; margin-bottom: 20px; color: #555; }
+
+    .hero-btn {
+      padding: 14px 24px;
+      background: #0088ff;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.25s;
+    }
+    .hero-btn:hover { transform: translateY(-3px); }
+
+    .hero-img {
+      width: 460px;
+      height: 360px;
+      background: url('https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=900&q=60');
+      background-size: cover;
+      border-radius: 22px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .services {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .services h2 { font-size: 34px; margin-bottom: 10px; }
+    .services p { color: #666; margin-bottom: 34px; }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+      text-align: left;
+      transition: 0.25s;
+      min-height: 160px;
+    }
+    .card:hover { transform: translateY(-6px); }
+
+    .card h3 { margin-bottom: 8px; font-size: 20px; }
+    .card p { color: #666; font-size: 15px; }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #f2f2f2;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    @media(max-width:900px) {
+      .hero { flex-direction: column; gap: 20px; text-align: center; }
+      .hero-img { width: 90%; height: 260px; }
+      .service-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>FreshSite</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Yangi avlod dizayni</h1>
+      <p>Kuchsiz, zerikarli va eski saytlar tugadi. Biz siz uchun eng zamonaviy, silliq va chiroyli interfeys yaratamiz.</p>
+      <button class="hero-btn">Boshlash</button>
+    </div>
+
+    <div class="hero-img"></div>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Xizmatlar</h2>
+    <p>Bizning eng mashhur xizmat turlari</p>
+
+    <div class="service-grid">
+      <div class="card">
+        <h3>UI/UX Dizayn</h3>
+        <p>Minimal, zamonaviy va qulay interfeyslar yaratamiz.</p>
+      </div>
+
+      <div class="card">
+        <h3>Veb Dasturlash</h3>
+        <p>Tez ishlaydigan, responsiv saytlar yasaymiz.</p>
+      </div>
+
+      <div class="card">
+        <h3>Brending</h3>
+        <p>Logotip, ranglar, uslub — brendingni to‘liq shakllantiramiz.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 FreshSite — Barcha huquqlar himoyalangan.
+  </footer>
+</body>
+</html>
